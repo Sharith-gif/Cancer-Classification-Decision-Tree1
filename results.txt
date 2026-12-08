@@ -1,0 +1,15 @@
+Cancer Classification using Decision Tree
+Dataset shape: (801, 20531)
+Accuracy: 96.27%
+
+              precision    recall  f1-score   support
+
+        BRCA       0.95      1.00      0.98        60
+        COAD       1.00      0.88      0.93        16
+        KIRC       0.97      1.00      0.98        30
+        LUAD       0.93      0.89      0.91        28
+        PRAD       1.00      0.96      0.98        27
+
+    accuracy                           0.96       161
+   macro avg       0.97      0.95      0.96       161
+weighted avg       0.96      0.96      0.96       161
